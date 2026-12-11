@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.connectyourgpt/whatsapp",
+  "title": "ConnectYourGPT",
+  "description": "Your AI sends and schedules WhatsApp from your own number. Claude reads your chats if you let it.",
+  "version": "0.6.0",
+  "websiteUrl": "https://connectyourgpt.com",
+  "icons": [
+    {
+      "src": "https://connectyourgpt.com/icon.svg?v=0c5e1a3e",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://connectyourgpt.com/sello-256.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    },
+    {
+      "src": "https://connectyourgpt.com/sello.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.connectyourgpt.com/mcp"
+    }
+  ]
+}
