@@ -3,6 +3,8 @@
 </p>
 
 <h1 align="center">ConnectYourGPT — WhatsApp MCP server for Claude and ChatGPT</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-connectyourgpt-whatsapp-mcp-d83686c5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-connectyourgpt-whatsapp-mcp-d83686c5)
+
 
 <p align="center">
   Your AI sends and schedules WhatsApp messages from <b>your own number</b>, to people and groups, posts statuses and keeps your follow-ups.<br>
