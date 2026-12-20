@@ -2,12 +2,12 @@
   <img src="assets/logo.png" alt="ConnectYourGPT logo" width="96" height="96">
 </p>
 
-<h1 align="center">ConnectYourGPT — WhatsApp MCP server for Claude and ChatGPT</h1>
+<h1 align="center">ConnectYourGPT: hosted WhatsApp MCP server for Claude and ChatGPT, nothing to install</h1>
 
 <p align="center">
   Your AI sends and schedules WhatsApp messages from <b>your own number</b>, to people and groups, posts statuses and keeps your follow-ups.<br>
   With Claude, turn on the chat archive and it reads, searches and sums up your chats too.<br>
-  <b>Hosted remote MCP server: nothing to install.</b>
+  <b>Remote MCP server with your own number: no Node, no Docker, no API key.</b>
 </p>
 
 <p align="center">
@@ -27,16 +27,16 @@ https://api.connectyourgpt.com/mcp
 |---|---|
 | **Transport** | Streamable HTTP (remote, hosted) |
 | **Auth** | OAuth with dynamic client registration |
-| **Works with** | Claude (Free, Pro, Max, Ultra, Team, Enterprise; web, desktop and mobile once connected) and ChatGPT Plus (web) |
+| **Works with** | Claude (Free, Pro, Max, Ultra, Team, Enterprise; web, desktop and, once connected, mobile and Claude Code) and ChatGPT Plus (web) |
 | **Tools** | 24, plus 4 chat-archive tools for Claude |
 | **WhatsApp connection** | Your own number, linked as a device (like WhatsApp Web) |
-| **Registry** | [`com.connectyourgpt/whatsapp`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.connectyourgpt/whatsapp) in the official MCP Registry ([`server.json`](server.json)) |
+| **Registry** | [`com.connectyourgpt/whatsapp`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.connectyourgpt/whatsapp&version=latest) in the official MCP Registry ([`server.json`](server.json)) |
 | **Price** | 249 MXN/month for the first number, 179 MXN for each additional one; free trial, no card |
 
 ## What your AI can do on WhatsApp
 
 - **Send and schedule** from your own number: text, a photo or a PDF, a location or a contact card, to a person or to a group you are in; schedule messages to a person up to 30 days ahead. It shows you the recipient, the text and the number it goes out from, and sends only after your yes.
-- **Track delivery**: each message shows whether it was sent, delivered or read.
+- **Track delivery**: each message to a person shows whether it was sent, delivered or read.
 - **Fix what it sent**: correct a text message or delete it for everyone; cancel a queued or scheduled one.
 - **Post WhatsApp statuses** and remove them.
 - **Manage your groups**: create, add or remove people, admins, name, description, settings, photo and invite link.
@@ -62,11 +62,17 @@ Examples you can paste:
    - **ChatGPT Plus** (web) — add it as a custom MCP server with OAuth. [Step-by-step guide](https://connectyourgpt.com/en/chatgpt?utm_source=github&utm_medium=readme).
 3. **Sign in, review the permissions and click Allow.** Then ask for your first message.
 
-Tested end to end on Claude and on ChatGPT Plus. Other MCP clients that support remote servers over Streamable HTTP with OAuth may work, but we have not tested them.
+Tested end to end on Claude and on ChatGPT Plus. In Claude Code, the connector you added on claude.ai shows up on its own when you sign in with your Claude subscription. Other MCP clients (Cursor, your own agent) can't connect: the server only accepts sign-ins from Claude and ChatGPT.
+
+## Guides
+
+- [Hosted WhatsApp MCP server: what it needs, and how it compares with a self-hosted server and Meta's official API](https://connectyourgpt.com/en/whatsapp-mcp-server?utm_source=github&utm_medium=readme)
+- [Can ChatGPT or Claude send WhatsApp messages?](https://connectyourgpt.com/en/can-chatgpt-send-whatsapp-messages?utm_source=github&utm_medium=readme)
+- [How to schedule WhatsApp messages with ChatGPT or Claude](https://connectyourgpt.com/en/schedule-whatsapp-messages-with-chatgpt?utm_source=github&utm_medium=readme)
 
 ## Tools
 
-Anything other people see (a message, a status, a change in a group) is always two steps: **prepare**, then **confirm** after your yes.
+Anything that goes out to other people (a message, a status, a change in a group) is always two steps: **prepare**, then **confirm** after your yes.
 
 | Tool | What it does |
 |---|---|
@@ -123,7 +129,7 @@ WhatsApp blocks numbers that send in bulk, so ConnectYourGPT is for writing to p
 
 ## En español
 
-**ConnectYourGPT conecta Claude o ChatGPT Plus a tu WhatsApp.** Tu IA envía y programa mensajes desde **tu propio número**, a personas y a tus grupos, publica estados y lleva tus seguimientos, siempre con tu sí. Con Claude, si enciendes el archivo de chats, también lee, busca y resume tus chats y te dice qué dicen las notas de voz. Es un conector MCP alojado: no hay nada que instalar.
+**ConnectYourGPT es un servidor MCP de WhatsApp sin instalar nada: conecta Claude o ChatGPT Plus a tu WhatsApp.** Tu IA envía y programa mensajes desde **tu propio número**, a personas y a tus grupos, publica estados y lleva tus seguimientos, siempre con tu sí. Con Claude, si enciendes el archivo de chats, también lee, busca y resume tus chats y te dice qué dicen las notas de voz en español. Está alojado: pegas una dirección en tu IA y entras con tu cuenta.
 
 **Cómo se conecta**
 
@@ -133,7 +139,9 @@ WhatsApp blocks numbers that send in bulk, so ConnectYourGPT is for writing to p
    - **ChatGPT Plus**, en la web: como servidor MCP personalizado ([guía paso a paso](https://connectyourgpt.com/chatgpt?utm_source=github&utm_medium=readme)).
 3. Entra con tu cuenta, revisa los permisos y pulsa *Permitir*. Después pídele, por ejemplo: «Escríbele a Ana que la cita es mañana a las 10».
 
-**Qué hace:** envía texto, fotos, PDF, ubicaciones y tarjetas de contacto, y programa mensajes a una persona hasta 30 días antes; escribe en tus grupos y los gestiona; publica y quita estados; corrige o borra para todos lo que envió; lleva tu agenda con notas con fecha, etapas y a quién escribir hoy, con un recordatorio cada mañana en tu WhatsApp; bloquea, silencia y fija; hasta 5 números en una cuenta. Con Claude y el archivo de chats encendido, lee tus chats y te pone al día.
+**Qué hace:** envía texto, fotos, PDF, ubicaciones y tarjetas de contacto, y programa mensajes a una persona hasta 30 días antes; escribe en tus grupos y los gestiona; publica y quita estados; corrige o borra para todos lo que envió; lleva tus contactos con notas con fecha, etapas y a quién escribir hoy, con un recordatorio en tu WhatsApp la mañana de los días en que toca; bloquea, silencia y fija; hasta 5 números en una cuenta. Con Claude y el archivo de chats encendido, lee tus chats y te pone al día.
+
+**Guías:** [servidor MCP de WhatsApp sin instalar nada](https://connectyourgpt.com/servidor-mcp-whatsapp?utm_source=github&utm_medium=readme) · [¿puede ChatGPT o Claude mandar mensajes de WhatsApp?](https://connectyourgpt.com/puede-chatgpt-mandar-whatsapp?utm_source=github&utm_medium=readme) · [cómo programar mensajes con ChatGPT o Claude](https://connectyourgpt.com/programar-mensajes-whatsapp-con-chatgpt?utm_source=github&utm_medium=readme)
 
 **Precio:** 249 MXN al mes el primer número y 179 MXN cada uno más, con Mercado Pago. **Prueba gratis de 3 días o 20 mensajes, sin tarjeta.** Cancelas cuando quieras. [Precio](https://connectyourgpt.com/precio?utm_source=github&utm_medium=readme).
 
