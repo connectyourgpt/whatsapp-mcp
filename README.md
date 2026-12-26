@@ -35,7 +35,7 @@ https://api.connectyourgpt.com/mcp
 
 ## What your AI can do on WhatsApp
 
-- **Send and schedule** from your own number: text, a photo or a PDF, a location or a contact card, to a person or to a group you are in; schedule messages to a person up to 30 days ahead. It shows you the recipient, the text and the number it goes out from, and sends only after your yes.
+- **Send and schedule** from your own number: text, a photo or a PDF, a location or a contact card, to a person or to a group you are in; schedule messages to a person up to 30 days ahead. It shows you the recipient, the text and the number it goes out from, and waits for your yes before sending.
 - **Track delivery**: each message to a person shows whether it was sent, delivered or read.
 - **Fix what it sent**: correct a text message or delete it for everyone; cancel a queued or scheduled one.
 - **Post WhatsApp statuses** and remove them.
