@@ -27,7 +27,7 @@ https://api.connectyourgpt.com/mcp
 |---|---|
 | **Transport** | Streamable HTTP (remote, hosted) |
 | **Auth** | OAuth with dynamic client registration |
-| **Works with** | Claude (Free, Pro, Max, Ultra, Team, Enterprise; web, desktop and, once connected, mobile and Claude Code) and ChatGPT Plus (web) |
+| **Works with** | Claude (Free, Pro, Max, Ultra, Team, Enterprise; web, desktop and, once connected, mobile and Claude Code) and ChatGPT Plus and Pro (web) |
 | **Tools** | 24, plus 4 chat-archive tools for Claude |
 | **WhatsApp connection** | Your own number, linked as a device (like WhatsApp Web) |
 | **Registry** | [`com.connectyourgpt/whatsapp`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.connectyourgpt/whatsapp&version=latest) in the official MCP Registry ([`server.json`](server.json)) |
@@ -59,14 +59,14 @@ Examples you can paste:
 1. **Create your account and link your WhatsApp** at [connectyourgpt.com](https://connectyourgpt.com/registro?utm_source=github&utm_medium=readme): scan the dashboard's QR code from WhatsApp → *Linked devices* → *Link a device*, or type an 8-character code on the same phone.
 2. **Add the connector to your AI** with the address `https://api.connectyourgpt.com/mcp`:
    - **Claude** — [open the form already filled in](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=ConnectYourGPT&connectorUrl=https%3A%2F%2Fapi.connectyourgpt.com%2Fmcp), or go to *Customize → Connectors → + Add → Add custom connector*. On Team and Enterprise, an organization admin adds it first. The free plan allows one custom connector. [Step-by-step guide](https://connectyourgpt.com/en/claude?utm_source=github&utm_medium=readme).
-   - **ChatGPT Plus** (web) — add it as a custom MCP server with OAuth. [Step-by-step guide](https://connectyourgpt.com/en/chatgpt?utm_source=github&utm_medium=readme).
+   - **ChatGPT Plus or Pro** (web) — add it as a custom MCP server with OAuth. [Step-by-step guide](https://connectyourgpt.com/en/chatgpt?utm_source=github&utm_medium=readme).
 3. **Sign in, review the permissions and click Allow.** Then ask for your first message.
 
 **Watch it in 2 minutes:** [How to connect Claude to WhatsApp](https://www.youtube.com/watch?v=4U4DWP9il2M) · [How to connect ChatGPT to WhatsApp](https://www.youtube.com/watch?v=4egpG2JlSsk) (send and schedule from your own number).
 
 **More short videos (a minute and a half each):** [Can ChatGPT or Claude send WhatsApp messages?](https://www.youtube.com/watch?v=cx_P2jl6UsI) · [How to schedule WhatsApp messages with ChatGPT or Claude](https://www.youtube.com/watch?v=QGsV6LcRHHM).
 
-Tested end to end on Claude and on ChatGPT Plus. In Claude Code, the connector you added on claude.ai shows up on its own when you sign in with your Claude subscription. Other MCP clients (Cursor, your own agent) can't connect: the server only accepts sign-ins from Claude and ChatGPT.
+Tested end to end on Claude and on ChatGPT Plus and Pro (last time on ChatGPT: Pro, December 29, 2026); not yet from the ChatGPT mobile app. OpenAI's help page only documents custom MCP servers for its business plans, so that could change. In Claude Code, the connector you added on claude.ai shows up on its own when you sign in with your Claude subscription. Other MCP clients (Cursor, your own agent) can't connect: the server only accepts sign-ins from Claude and ChatGPT.
 
 ## Guides
 
@@ -133,14 +133,14 @@ WhatsApp blocks numbers that send in bulk, so ConnectYourGPT is for writing to p
 
 ## En español
 
-**ConnectYourGPT es un servidor MCP de WhatsApp sin instalar nada: conecta Claude o ChatGPT Plus a tu WhatsApp.** Tu IA envía y programa mensajes desde **tu propio número**, a personas y a tus grupos, publica estados y lleva tus seguimientos, siempre con tu sí. Con Claude, si enciendes el archivo de chats, también lee, busca y resume tus chats y te dice qué dicen las notas de voz en español. Está alojado: pegas una dirección en tu IA y entras con tu cuenta.
+**ConnectYourGPT es un servidor MCP de WhatsApp sin instalar nada: conecta Claude o ChatGPT (Plus o Pro) a tu WhatsApp.** Tu IA envía y programa mensajes desde **tu propio número**, a personas y a tus grupos, publica estados y lleva tus seguimientos, siempre con tu sí. Con Claude, si enciendes el archivo de chats, también lee, busca y resume tus chats y te dice qué dicen las notas de voz en español. Está alojado: pegas una dirección en tu IA y entras con tu cuenta.
 
 **Cómo se conecta**
 
 1. Crea tu cuenta en [connectyourgpt.com](https://connectyourgpt.com/registro?utm_source=github&utm_medium=readme) y vincula tu WhatsApp como en WhatsApp Web (con el código QR o con un código de 8 caracteres en el mismo celular).
 2. Añade el conector a tu IA con la dirección `https://api.connectyourgpt.com/mcp`:
    - **Claude:** *Personalización → Conectores → + Añadir → Añadir conector personalizado* ([guía paso a paso](https://connectyourgpt.com/claude?utm_source=github&utm_medium=readme)). Funciona en todos los planes, también el gratuito (admite un conector personalizado).
-   - **ChatGPT Plus**, en la web: como servidor MCP personalizado ([guía paso a paso](https://connectyourgpt.com/chatgpt?utm_source=github&utm_medium=readme)).
+   - **ChatGPT Plus o Pro**, en la web: como servidor MCP personalizado ([guía paso a paso](https://connectyourgpt.com/chatgpt?utm_source=github&utm_medium=readme)).
 3. Entra con tu cuenta, revisa los permisos y pulsa *Permitir*. Después pídele, por ejemplo: «Escríbele a Ana que la cita es mañana a las 10».
 
 **Míralo en 2 minutos:** [Cómo conectar ChatGPT a tu WhatsApp](https://www.youtube.com/watch?v=MRwgRYBsbBE) · [Cómo conectar Claude a tu WhatsApp](https://www.youtube.com/watch?v=eMuxq3qf__o) (enviar y programar mensajes desde tu número).
